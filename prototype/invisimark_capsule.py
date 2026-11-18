@@ -119,6 +119,8 @@ def show_capsule(capsule: bytes, password: str) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     import argparse
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(description="InvisiMark offline research capsule (not DRM)")
     parser.add_argument("action", choices=["pack", "verify", "view"])
     parser.add_argument("input", type=Path)
